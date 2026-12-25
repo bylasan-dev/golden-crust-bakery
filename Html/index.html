@@ -6,7 +6,154 @@
     <title>Golden Crust</title>
 </head>
 <body>
-    
+    <header id="home">
+        <h1>Golden Crust</h1>
+         <nav>
+             <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <main>
+        <!-- Main content of the page -->
+       
+        <section class="about" id="about">
+            <!-- About section -->
+             <div class="about-content">
+        <h2>About Golden Crust</h2>
+
+
+        <p>
+            Golden Crust is a small neighborhood bakery.
+            Every morning before sunrise we start the ovens
+            and bake our bread, pastries, and cookies from scratch.
+        </p>
+    </div>
+
+
+    <div class="about-image">
+        <img src="../imgs/bakery.jpg"
+             alt="Freshly baked bread and pastries displayed in a bakery"
+               width="600"
+    height="400">
+               
+    </div>
+</section>
+
+ <section class="menu" id="menu">
+            <!-- Menu section -->
+        <h2>Our Menu</h2>
+
+
+        <div class="menu-container">
+
+
+            <article class="menu-card">
+                <h3>Butter Croissant</h3>
+                <p class="price">1.50 JD</p>
+                <p>Flaky, golden layers baked fresh every morning.</p>
+            </article>
+
+
+            <article class="menu-card">
+                <h3>Sourdough Loaf</h3>
+                <p class="price">3.00 JD</p>
+                <p>Slow-fermented for 24 hours, with a crisp crust and a chewy inside.</p>
+            </article>
+
+
+            <article class="menu-card">
+                <h3>Cardamom Cinnamon Roll</h3>
+                <p class="price">2.00 JD</p>
+                <p>Soft and swirled, finished with a light cardamom glaze.</p>
+            </article>
+
+
+            <article class="menu-card">
+                <h3>Chocolate Chip Cookie</h3>
+                <p class="price">1.00 JD</p>
+                <p>Crisp at the edges, gooey in the middle, made with dark chocolate chunks.</p>
+            </article>
+
+
+        </div>
+    </section>
+
+
+       
+<section id="contact">
+    <!-- Contact section -->
+  <h2>Contact</h2>
+
+  <form>
+
+    <!-- Name Field -->
+    <div class="form-group">
+      <label for="name">Name</label>
+      <input
+        type="text"
+        id="name"
+        name="name"
+        autocomplete="name"
+        required
+      >
+    </div>
+
+    <!-- Email Field -->
+    <div class="form-group">
+      <label for="email">Email</label>
+      <input
+        type="email"
+        id="email"
+        name="email"
+        autocomplete="email"
+        required
+      >
+    </div>
+
+    <!-- Topic Field -->
+    <div class="form-group">
+      <label for="topic">Topic</label>
+
+<select id="topic" name="topic" required>
+  <option value="" selected disabled>
+    Select a topic
+  </option>
+
+  <option value="order">Order</option>
+  <option value="feedback">Feedback</option>
+  <option value="other">Other</option>
+</select>
+    </div>
+
+    <!-- Message Field -->
+    <div class="form-group">
+      <label for="message">Message</label>
+      <textarea
+        id="message"
+        name="message"
+        rows="6"
+        required
+      ></textarea>
+    </div>
+
+    <button type="submit">Submit</button>
+
+  </form>
+</section>
+
+    </main>
+
+
+    <footer>
+        <!-- Footer content -->
+          <p>&copy; 2026 Golden Crust</p>
+    </footer>
     
 </body>
 </html>
